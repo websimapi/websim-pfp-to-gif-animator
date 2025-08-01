@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PFP to GIF Animator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <h1>PFP to GIF Animator</h1>
+        <p class="subtitle">Upload a profile picture, save it, and create a fun animated GIF!</p>
+        
+        <div class="upload-section">
+            <h2>1. Upload Your Image</h2>
+            <input type="file" id="file-input" accept="image/*">
+            <button id="upload-btn">Upload and Animate</button>
+        </div>
+        
+        <div id="status"></div>
+
+        <div class="results-section">
+            <div class="image-container">
+                <h3>Original Image</h3>
+                <img id="original-image" src="" alt="Your uploaded image" style="display:none;">
+            </div>
+            <div class="image-container">
+                <h3>Animated GIF</h3>
+                <div id="gif-wrapper">
+                    <img id="animated-gif" src="" alt="Your animated GIF" style="display:none;">
+                    <div id="loading-gif" style="display:none;">
+                        <div class="spinner"></div>
+                        Generating GIF...
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="history-container">
+            <h2>Your PFP History</h2>
+            <div id="pfp-history">Your past images will appear here.</div>
+        </div>
+    </div>
+
+    <!-- Hidden canvas for animation frames -->
+    <canvas id="animation-canvas" style="display:none;"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/gif.js/dist/gif.js"></script>
+    <script src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
